@@ -1,0 +1,473 @@
+{
+  "records": [
+    {
+      "iteration": 1,
+      "ris": 1,
+      "params": {
+        "h_grad": 0.5,
+        "v_grad": 0.0,
+        "curvature": 0.5,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：当前轮次过少，无法生成全局规律。根据历史最佳参数，保持现状进行探索。",
+      "gain": 47.55503745964117,
+      "phase": "coarse"
+    },
+    {
+      "iteration": 2,
+      "ris": 2,
+      "params": {
+        "h_grad": 0.5,
+        "v_grad": 0.0,
+        "curvature": 0.5,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：当前仅有一次迭代，无法从历史记录中提取有效规律。根据全局最佳参数，保持当前最优参数设置进行探索。",
+      "gain": 47.41555768210127,
+      "phase": "coarse"
+    },
+    {
+      "iteration": 3,
+      "ris": 1,
+      "params": {
+        "h_grad": 0.5,
+        "v_grad": 0.0,
+        "curvature": 0.5,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：当前探索的区域 h_grad 和 curvature 均固定为 0.5，没有变化，且增益持续上升，说明当前参数设定非常有效。根据UCB分层探索原则，建议继续探索其他区域以验证当前参数的普遍有效性。",
+      "gain": 46.66389109605952,
+      "phase": "coarse"
+    },
+    {
+      "iteration": 4,
+      "ris": 2,
+      "params": {
+        "h_grad": 0.55,
+        "v_grad": 0.0,
+        "curvature": 0.55,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：当前探索的区域仅集中在 h_grad, curvature 和其他参数固定的情况下，增益持续上升，说明在这些参数值附近可能存在较好的增益表现。根据历史最佳参数，当前参数设置已经接近最佳，但仍在上升趋势中。为了继续提高增益，建议轻微调整 h_grad 和 curvature，同时保留其他参数不变。",
+      "gain": 47.83947988529464,
+      "phase": "coarse"
+    },
+    {
+      "iteration": 5,
+      "ris": 1,
+      "params": {
+        "h_grad": 0.5,
+        "v_grad": 0.0,
+        "curvature": 0.5,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：当前区域(0.5, 0.0, 0.5, 0.0, 0.0, 0.0)表现出稳定的增益上升趋势，但尚未达到历史最佳增益。根据UCB分层探索策略，建议跳转至UCB排名Top1的区域进行探索。",
+      "gain": 46.53436230008329,
+      "phase": "coarse"
+    },
+    {
+      "iteration": 6,
+      "ris": 2,
+      "params": {
+        "h_grad": 0.55,
+        "v_grad": 0.0,
+        "curvature": 0.55,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：当前局部趋势持续上升，且最近5轮增益变化显著提升 +11.09 dB。历史最佳参数集中在 h_grad 和 curvature 上为 0.55，且其他参数为 0。因此，可以认为 h_grad 和 curvature 对增益影响较大，可以继续在这些参数附近进行探索。",
+      "gain": 47.24082315763867,
+      "phase": "coarse"
+    },
+    {
+      "iteration": 7,
+      "ris": 1,
+      "params": {
+        "h_grad": 0.5,
+        "v_grad": 0.0,
+        "curvature": 0.5,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：当前区域(0.5,0.0,0.5,0.0,0.0,0.0)表现出稳定的高增益趋势，但为了进一步探索可能的优化空间，我们将尝试跳转至UCB排名Top1的区域。",
+      "gain": 47.278888504571874,
+      "phase": "coarse"
+    },
+    {
+      "iteration": 8,
+      "ris": 2,
+      "params": {
+        "h_grad": 0.55,
+        "v_grad": 0.0,
+        "curvature": 0.55,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.05
+      },
+      "analysis": "分析：根据当前局部趋势，增益呈现持续上升趋势，且最近5轮的增益变化达到+10.49 dB。考虑到当前最佳参数已达到47.84 dB，为了进一步探索可能的更高增益，应优先考虑在当前最佳参数的基础上进行微小调整。",
+      "gain": 46.39801852881021,
+      "phase": "coarse"
+    },
+    {
+      "iteration": 9,
+      "ris": 1,
+      "params": {
+        "h_grad": 0.55,
+        "v_grad": 0.0,
+        "curvature": 0.55,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：当前区域的参数组合已经较为稳定，且增益表现良好。根据局部趋势显示，增益持续上升，因此可以考虑在当前参数的基础上进行微调以探索更优解。优先考虑提升增益的参数 h_grad 和 curvature。",
+      "gain": 47.18207682179355,
+      "phase": "coarse"
+    },
+    {
+      "iteration": 10,
+      "ris": 2,
+      "params": {
+        "h_grad": 0.55,
+        "v_grad": 0.0,
+        "curvature": 0.55,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "根据当前的局部趋势和历史数据，我们可以观察到在 h_grad 和 curvature 参数范围内表现最佳。当前区域的参数设置已经接近历史最佳，且增益有所下降，这表明需要探索新的区域以寻找可能的更高增益。\n\n分析：当前区域的参数设置已经接近历史最佳，h_grad 和 curvature 的重要性明显。需要探索新的区域以寻找可能的更高增益。",
+      "gain": 46.527438399916136,
+      "phase": "coarse"
+    },
+    {
+      "iteration": 11,
+      "ris": 1,
+      "params": {
+        "h_grad": 0.55,
+        "v_grad": 0.0,
+        "curvature": 0.55,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：根据全局规律和局部趋势，当前区域的参数组合已经很接近历史最佳参数，且增益波动较小，显示了较好的稳定性。但由于所有区域探索次数已达上限，建议进行扰动生成新起点，探索未知区域。考虑到活跃参数为 h_grad 和 curvature，选择这两个参数进行微调。",
+      "gain": 46.955784623483595,
+      "phase": "coarse"
+    },
+    {
+      "iteration": 12,
+      "ris": 2,
+      "params": {
+        "h_grad": 0.35,
+        "v_grad": 0.0,
+        "curvature": 0.2,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：根据全局规律和局部趋势，当前区域在 h_grad 和 curvature 上已经接近历史最佳参数，增益呈现下降趋势。建议跳转到未探索或探索较少的区域，以期发现新的高增益区域。根据精英存档，区域 (2,1) 有最高的增益，建议优先探索该区域。",
+      "gain": 46.462957144444175,
+      "phase": "coarse"
+    },
+    {
+      "iteration": 13,
+      "ris": 1,
+      "params": {
+        "h_grad": 0.55,
+        "v_grad": 0.0,
+        "curvature": 0.55,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：当前阶段处于粗网格探索，目标是快速覆盖所有大区域。根据历史最佳参数和全局规律，水平梯度（h_grad）和曲率（curvature）对增益影响最大。根据最近5轮记录，增益值在46.53到47.28 dB之间，显示出一定的波动性，但整体稳定。因此，建议优先探索当前最佳参数附近的区域，以确保快速收敛。",
+      "gain": 45.86726585420243,
+      "phase": "coarse"
+    },
+    {
+      "iteration": 14,
+      "ris": 2,
+      "params": {
+        "h_grad": 0.55,
+        "v_grad": 0.0,
+        "curvature": 0.55,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：根据历史最佳参数和最近的探索趋势，水平梯度（h_grad）和曲率（curvature）对增益有显著影响。尽管增益有所下降，但保持这两个参数在0.5附近仍可能找到局部最优解。边缘效应（edge_boost）对增益影响较小，可以暂时不作调整。",
+      "gain": 46.96052313361597,
+      "phase": "coarse"
+    },
+    {
+      "iteration": 15,
+      "ris": 1,
+      "params": {
+        "h_grad": 0.35,
+        "v_grad": 0.0,
+        "curvature": 0.2,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：根据全局规律，水平梯度（h_grad）和曲率（curvature）对增益影响最大，且保持在0.5左右时增益较高。局部趋势显示当前探索区域增益持续下降，建议跳转到历史最佳参数区域(2,1)。",
+      "gain": 47.59303014280822,
+      "phase": "coarse"
+    },
+    {
+      "iteration": 16,
+      "ris": 2,
+      "params": {
+        "h_grad": 0.375,
+        "v_grad": 0.0,
+        "curvature": 0.22499999999999998,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：基于历史最佳参数和最近的增益情况，当前区域(3,3)的增益为48.46 dB，显示出较好的潜力。根据UCB推荐，(2,1)区域具有最高的探索价值，但考虑到已经在这个区域进行了大量探索，建议在(3,3)区域进行细调以精修峰顶。当前的参数设置表明水平梯度和曲率对增益的影响较大，因此可以适当调整这两个参数来寻找最优解。",
+      "gain": 47.82792838415208,
+      "phase": "fine"
+    },
+    {
+      "iteration": 17,
+      "ris": 1,
+      "params": {
+        "h_grad": 0.4,
+        "v_grad": 0.0,
+        "curvature": 0.2,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：根据历史最佳参数和全局规律，当前区域的最优参数集中在较低的水平梯度和曲率值附近。最近的增益变化显示了增益的稳定性，且边缘效应影响较小。在Top3区域中，(2,1)区域的UCB值最高，表明其潜在收益较大。因此，建议在(2,1)区域内进行细调。",
+      "gain": 47.782405234265084,
+      "phase": "fine"
+    },
+    {
+      "iteration": 18,
+      "ris": 2,
+      "params": {
+        "h_grad": 0.35,
+        "v_grad": 0.0,
+        "curvature": 0.22,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "规律分析：根据历史最佳参数和全局规律，当前最优区域集中在曲率（curvature）约为0.55且边缘增强（edge_boost）为0.00的区域。最近的探索结果显示增益有持续上升的趋势，且在局部趋势分析中也显示了增益的持续上升。尽管边缘效应对增益影响较小，但在最优区域内进行精细搜索时，仍需考虑边缘增强的影响。在细网格精修阶段，应重点在Top3区域之间进行细调，以达到更高峰值。",
+      "gain": 47.41220414447931,
+      "phase": "fine"
+    },
+    {
+      "iteration": 19,
+      "ris": 1,
+      "params": {
+        "h_grad": 0.45,
+        "v_grad": 0.0,
+        "curvature": 0.25,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "根据历史最佳参数和全局规律，当前阶段应集中在水平梯度（h_grad）和曲率（curvature）上进行精细调整。虽然历史最佳增益和参数已经确定，但考虑到最近的增益变化趋势和局部趋势显示增益持续上升，建议适当调整参数以期进一步提升性能。基于精英存档中已有的高水平增益参数（特别是在区域 (2, 1) 的参数），可以尝试在该区域内进行精细调优。",
+      "gain": 48.17032492045118,
+      "phase": "fine"
+    },
+    {
+      "iteration": 20,
+      "ris": 2,
+      "params": {
+        "h_grad": 0.55,
+        "v_grad": 0.0,
+        "curvature": 0.55,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：根据历史最佳参数和精英存档，当前最优区域集中在高水平梯度和高曲率的设置。最近的增益变化趋势显示增益在持续上升，特别是在区域 (2, 1) 表现出色。基于 UCB 探索排名，建议在区域 (2, 1) 细修，以进一步探索此区域的峰值。",
+      "gain": 48.2372325826679,
+      "phase": "fine"
+    },
+    {
+      "iteration": 21,
+      "ris": 1,
+      "params": {
+        "h_grad": 0.37,
+        "v_grad": 0.0,
+        "curvature": 0.2,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：根据多区域探索的数据，当前最优区域 (2, 1) 的参数为 h_grad=0.35, curvature=0.20，增益达到 49.78 dB，远高于其他区域。同时，局部趋势显示增益持续上升。由于当前处于细网格精修阶段，建议在 (2, 1) 区域附近进行精细搜索，以进一步提升增益。",
+      "gain": 46.41435659929715,
+      "phase": "fine"
+    },
+    {
+      "iteration": 22,
+      "ris": 2,
+      "params": {
+        "h_grad": 0.375,
+        "v_grad": 0.0,
+        "curvature": 0.22499999999999998,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "根据最新的全局规律和局部趋势分析，当前探索区域较为集中在 (2, 1) 和 (3, 3)。尤其是 (2, 1) 区域表现尤为突出，UCB 排名第一，增益达到 49.78 dB。从历史最佳参数和最近几次探索中，可以发现水平梯度 `h_grad` 对增益影响较大，其次是曲率 `curvature`。考虑到已经进行了大量的探索，现在应该在 Top3 区域之间进行细调，进一步优化参数以寻找峰顶。",
+      "gain": 48.817819828092944,
+      "phase": "fine"
+    },
+    {
+      "iteration": 23,
+      "ris": 1,
+      "params": {
+        "h_grad": 0.44,
+        "v_grad": 0.0,
+        "curvature": 0.25,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：当前阶段为细网格精修，目标是在最优区域内精细搜索峰顶。根据局部趋势，增益呈现持续上升的趋势，且在 h_grad ∈ [0.35, 0.55] 和 curvature ∈ [0.20, 0.55] 的区域表现较好。从精英存档中可以看出，区域 (2, 1) 的增益最高，为 49.78 dB，因此可以在此区域进行细网格精修。",
+      "gain": 48.324191195509,
+      "phase": "fine"
+    },
+    {
+      "iteration": 24,
+      "ris": 2,
+      "params": {
+        "h_grad": 0.4,
+        "v_grad": 0.0,
+        "curvature": 0.25,
+        "offset": 0.1,
+        "row_variation": 0.05,
+        "edge_boost": 0.0
+      },
+      "analysis": "根据历史数据和当前探索区域，当前阶段应当在最优区域内进行精细搜索。从最近的探索记录来看，增益有持续上升的趋势，特别是在 `h_grad` 和 `curvature` 参数值较高的区域，如 (2, 1) 区域，增益达到了 49.78 dB。这意味着当前应更聚焦于这些参数值较高的区域，并进行细致调整以找到更优的参数组合。\n\n分析：当前区域 (2, 1) 已经显示较高的增益，建议进行精细调整，提升 `h",
+      "gain": 48.86099406239275,
+      "phase": "fine"
+    },
+    {
+      "iteration": 25,
+      "ris": 1,
+      "params": {
+        "h_grad": 0.44,
+        "v_grad": 0.0,
+        "curvature": 0.25,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：根据历史最佳参数和全局规律，当前最优区域在 (2, 1) 区域附近。最近的探索显示增益在47.6到48.3之间波动，且在 (2, 1) 区域发现过增益为49.78 dB的最佳参数。当前阶段应精细调整参数，在 (2, 1) 区域内进行微调，以达到增益峰值。",
+      "gain": 48.96684286688859,
+      "phase": "fine"
+    },
+    {
+      "iteration": 26,
+      "ris": 2,
+      "params": {
+        "h_grad": 0.55,
+        "v_grad": 0.0,
+        "curvature": 0.55,
+        "offset": 0.1,
+        "row_variation": 0.05,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：根据全局规律和局部趋势，当前探索区域的增益趋势持续上升，且在水平梯度 `h_grad` 为 0.55 时表现较好。在曲率 `curvature`、偏移 `offset` 和行间微扰 `row_variation` 这些活跃参数中，曲率的影响权重最高，这表明曲率在提高增益方面起到了关键作用。因此，建议在当前最优区域内进行细调。",
+      "gain": 47.35252961715125,
+      "phase": "fine"
+    },
+    {
+      "iteration": 27,
+      "ris": 1,
+      "params": {
+        "h_grad": 0.43,
+        "v_grad": 0.0,
+        "curvature": 0.2,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：根据历史最佳参数，当前最优区域集中在 (2, 1)。最近的探索区域 (2, 1) 也表现出较高的增益。局部趋势显示增益持续上升，且曲率 `curvature` 的影响权重最高，其次是 `h_grad`。推荐继续探索 (2, 1) 区域，以进一步精修搜索。",
+      "gain": 47.69811533138102,
+      "phase": "fine"
+    },
+    {
+      "iteration": 28,
+      "ris": 2,
+      "params": {
+        "h_grad": 0.35,
+        "v_grad": 0.0,
+        "curvature": 0.22,
+        "offset": 0.1,
+        "row_variation": 0.05,
+        "edge_boost": 0.0
+      },
+      "analysis": "当前阶段已经进行了 28 轮迭代，目标是在最优区域内精细搜索峰顶。从历史最佳参数和多区域探索的精英存档来看，`curvature`、`offset` 和 `row_variation` 是关键参数。最近的探索中，`h_grad` 和 `v_grad` 的变化较小，且增益波动不大。推荐的区域 (2, 1) 已经进行了 153 次探索，显示出该区域具有较高的增益潜力。因此，下一轮探索建议在 (2, 1",
+      "gain": 47.71051415790983,
+      "phase": "fine"
+    },
+    {
+      "iteration": 29,
+      "ris": 1,
+      "params": {
+        "h_grad": 0.43,
+        "v_grad": 0.0,
+        "curvature": 0.24,
+        "offset": 0.0,
+        "row_variation": 0.0,
+        "edge_boost": 0.0
+      },
+      "analysis": "分析：根据历史最佳参数和全局规律，当前参数已经接近最优区域。最近的探索显示出增益基本平稳，但UCB推荐继续在(2, 1)区域探索。因此，我们可以在该区域的附近进行细调，同时保持`h_grad`和`curvature`在历史最佳参数附近波动。",
+      "gain": 49.15383686023833,
+      "phase": "fine"
+    },
+    {
+      "iteration": 30,
+      "ris": 2,
+      "params": {
+        "h_grad": 0.55,
+        "v_grad": 0.0,
+        "curvature": 0.55,
+        "offset": 0.1,
+        "row_variation": 0.05,
+        "edge_boost": 0.0
+      },
+      "analysis": "- 最近的局部趋势显示增益在持续下降，可能需要在高增益区域进行精细搜索。\n- 高增益配置集中在 `h_grad` 较高和 `curvature` 较高的区域。\n- 增益在 `h_grad` 为 0.55 且 `curvature` 为 0.55 时达到 48.24 dB，说明在该区域进行精细搜索是有意义的。",
+      "gain": 46.88730724108161,
+      "phase": "fine"
+    }
+  ],
+  "best_gain": 49.15383686023833,
+  "base_gain": 59.330844751669744,
+  "best_params_ris1": {
+    "h_grad": 0.43,
+    "v_grad": 0.0,
+    "curvature": 0.24,
+    "offset": 0.0,
+    "row_variation": 0.0,
+    "edge_boost": 0.0
+  },
+  "best_params_ris2": {
+    "h_grad": 0.35,
+    "v_grad": 0.0,
+    "curvature": 0.22,
+    "offset": 0.1,
+    "row_variation": 0.05,
+    "edge_boost": 0.0
+  },
+  "global_summary": "1. 当水平梯度 `h_grad` 和垂直梯度 `v_grad` 均为 0.00，且曲率 `curv` 为 0.50 时，增益通常在 46.53 到 47.84 dB 之间波动。\n2. 当水平梯度 `h_grad` 为 0.55 且垂直梯度 `v_grad` 为 0.00 时，增益相对较高，通常在 46.40 到 48.24 dB 之间。\n3. 边缘效应 `edge` 对增益的影响较小，仅在少数情况下增益有轻微变化，如从 46.40 dB 变为 46.53 dB。"
+}
